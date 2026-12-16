@@ -1,6 +1,6 @@
 aiogram==2.19
-captcha==0.3
+captcha
 matplotlib
-phonenumbers==8.12.40
-pymorphy2==0.9.1
-pyparsing==3.0.0
+phonenumbers
+pymorphy2
+pyparsing
