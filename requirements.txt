@@ -1,6 +1,6 @@
 aiogram==2.19
 captcha
-matplotlib
+matplotlib==3.8.4
 phonenumbers
 pymorphy2
 pyparsing
